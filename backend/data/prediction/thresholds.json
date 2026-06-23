@@ -1,0 +1,39 @@
+{
+  "score_thresholds": {
+    "low": 0.3,
+    "medium": 0.6,
+    "high": 0.8
+  },
+  "pest_weights": {
+    "稻飞虱": 0.95,
+    "二化螟": 0.9,
+    "棉铃虫": 0.85,
+    "玉米螟": 0.85,
+    "蚜虫": 0.8
+  },
+  "pest_slugs": {
+    "稻飞虱": "rice_planthopper",
+    "二化螟": "rice_stem_borer",
+    "棉铃虫": "cotton_bollworm",
+    "玉米螟": "corn_borer",
+    "蚜虫": "aphid"
+  },
+  "weather": {
+    "high_humidity_pct": 75,
+    "heavy_rainfall_mm": 8,
+    "humidity_boost": 0.08,
+    "rainfall_boost": 0.06,
+    "warm_temp_c": 28,
+    "warmth_boost": 0.04
+  },
+  "feature_weights": {
+    "count_cap": 0.35,
+    "count_per_record": 0.04,
+    "confidence_cap": 0.2,
+    "recency_3d": 0.12,
+    "recency_7d": 0.06,
+    "diversity_cap": 0.1,
+    "active_days_cap": 0.08
+  },
+  "daily_trend_increment": 0.015
+}

@@ -1,0 +1,47 @@
+# Python
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Django / env
+.env
+backend/.env
+backend/media/
+backend/staticfiles/
+
+# Optional local AI assets
+backend/data/knowledge/docs/
+backend/data/knowledge/faiss.index
+backend/data/knowledge/metadata.json
+backend/models/*.pt
+
+# Local private docs kept outside the public snapshot
+docs/*
+!docs/README.md
+TASKS.md
+AI辅助开发协作指南.md
+前后端启动.md
+项目基础环境搭建.md
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Editor / agent tooling
+.vscode/
+frontend/.vscode/
+.idea/
+.agents/
+.claude/
+frontend/.claude/
+skills-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
